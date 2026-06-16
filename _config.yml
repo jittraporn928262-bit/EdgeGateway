@@ -1,0 +1,4 @@
+title: Edge Gateway
+description: A network node that connects local devices to the cloud, providing routing, security, and data processing at the network edge.
+theme: jekyll-theme-cayman
+show_downloads: false
